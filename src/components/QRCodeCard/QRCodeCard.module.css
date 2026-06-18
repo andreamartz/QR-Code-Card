@@ -1,31 +1,8 @@
-.parent, .parent * {
-  /* Colors */
-  --color-slate-900: hsl(218, 44%, 22%);
-  --color-slate-500: hsl(216, 15%, 48%);
-  --color-slate-300: hsl(212, 45%, 89%);
-  --color-white: hsl(0, 0%, 100%);
-  --color-transparent-gray: hsl(0, 0%, 0% / 25%);
-  /* Typography */
-  --font-size-heading: 22px;
-  --font-size-description: 15px;
-  --font-weight-bold: 700;
-  --font-weight-regular: 400;
-  --line-height-heading: 120%;
-  --line-height-description: 140%;
-  --letter-spacing-heading: 0px;
-  --letter-spacing-description: 0.2px;
-  /* Spacing */
-  --spacing-500: 40px;
-  --spacing-300: 24px;
-  --spacing-250: 20px;
-  --spacing-200: 16px;
-}
-
 .parent {
   align-items: center;
   background-color: var(--color-slate-300);
   display: flex;
-  font-family: var(--sans);
+  font-family: var(--font-sans);
   justify-content: center;
   min-height: 100dvh;  /* parent of container must have a height in order to be able to center it the container vertically */
   width: 100vw;
