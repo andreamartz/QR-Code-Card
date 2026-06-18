@@ -10,9 +10,9 @@ const QRCodeCard = ({ image, title, description }: QRCodeCardType) => {
   return (
     <div className={styles.parent}>
       <div className={styles.container}>
-        <img className={styles.image} src={image} alt="QR code" />
+        <img className={styles.image} src={image} alt="QR code linked to Frontend Mentor" />
         <article className={styles.article}>
-          <h1 className={styles.title}>{title}</h1>
+          <h2 className={styles.title}>{title}</h2>
           <p className={styles.description}>{description}</p>
         </article>
       </div>
