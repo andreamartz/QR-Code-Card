@@ -1,0 +1,15 @@
+@import "@fontsource-variable/outfit";
+
+:root {
+  --sans: "Outfit Variable", "Outfit", "Segoe UI", Roboto, sans-serif;
+  --heading: "Outfit Variable", "Outfit", "Segoe UI", Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}

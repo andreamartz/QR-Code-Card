@@ -1,0 +1,70 @@
+.parent, .parent * {
+  /* Colors */
+  --color-slate-900: hsl(218, 44%, 22%);
+  --color-slate-500: hsl(216, 15%, 48%);
+  --color-slate-300: hsl(212, 45%, 89%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-transparent-gray: hsl(0, 0%, 0% / 25%);
+  /* Typography */
+  --font-size-heading: 22px;
+  --font-size-description: 15px;
+  --font-weight-bold: 700;
+  --font-weight-regular: 400;
+  --line-height-heading: 120%;
+  --line-height-description: 140%;
+  --letter-spacing-heading: 0px;
+  --letter-spacing-description: 0.2px;
+  /* Spacing */
+  --spacing-500: 40px;
+  --spacing-300: 24px;
+  --spacing-250: 20px;
+  --spacing-200: 16px;
+}
+
+.parent {
+  align-items: center;
+  background-color: var(--color-slate-300);
+  display: flex;
+  font-family: var(--sans);
+  justify-content: center;
+  min-height: 100dvh;  /* parent of container must have a height in order to be able to center it the container vertically */
+  width: 100vw;
+}
+
+.container {
+  background-color: var(--color-white);
+  border-radius: var(--spacing-250);
+  padding: var(--spacing-200) var(--spacing-200) var(--spacing-500) var(--spacing-200);
+  width: 320px;
+}
+
+.image {
+  border-radius: var(--spacing-250);
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: var(--spacing-300);
+}
+
+.article {
+  padding-left: var(--spacing-200);
+  padding-right: var(--spacing-200);
+  text-align: center;
+}
+
+.title {
+  color: var(--color-slate-900);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-heading);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--letter-spacing-heading);
+  padding-bottom: var(--spacing-200);
+}
+
+.description {
+  color: var(--color-slate-500);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-description);
+  line-height: var(--line-height-description);
+  letter-spacing: var(--letter-spacing-description);
+}
